@@ -49,9 +49,30 @@ Supabase (Postgres, Auth, Storage)
 ```
 apps/mobile/       Expo app (Android, iOS and web)
 apps/web/          Next.js API routes and cron jobs
-packages/shared/   Shared types, zod schemas and API client
+packages/shared/   Shared types, zod schemas and helpers
 docs/              Screenshots
 ```
+
+## Getting started
+
+Needs Node.js 22.18 or later.
+
+```bash
+npm install          # installs every workspace from the repo root
+
+npm run dev -w mobile    # Expo dev server (scan the QR code with Expo Go, or press w for web)
+npm run dev -w web       # Next.js API on http://localhost:3000 (try /api/health)
+```
+
+Checks, run from the repo root with Turborepo:
+
+```bash
+npm run lint
+npm run type-check
+npm run test
+```
+
+The same three checks run in GitHub Actions on every pull request.
 
 ## Disclaimer
 

@@ -5,15 +5,15 @@
 
 ## Step 1: Repository setup
 - [x] Scaffold folders, README, ROADMAP, CLAUDE.md, licence and .gitignore
-- [ ] Create the GitHub repository and push the scaffold
+- [x] Create the GitHub repository and push the scaffold
 - [ ] Open one issue for each step below
 
 ## Step 2: Monorepo and app scaffolds
-- [ ] Turborepo with npm workspaces
-- [ ] `apps/mobile`: Expo app with Expo Router, TypeScript and NativeWind
-- [ ] `apps/web`: Next.js app with a `/api/health` route
-- [ ] `packages/shared`: zod schemas for a pantry item
-- [ ] First GitHub Actions workflow: lint and type-check on every pull request
+- [x] Turborepo with npm workspaces
+- [x] `apps/mobile`: Expo app with Expo Router, TypeScript and NativeWind
+- [x] `apps/web`: Next.js app with a `/api/health` route
+- [x] `packages/shared`: zod schemas for a pantry item
+- [x] First GitHub Actions workflow: lint and type-check on every pull request
 
 ## Step 3: Supabase and sign-in
 - [ ] Create the Supabase project (free tier)

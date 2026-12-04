@@ -4,7 +4,7 @@ Mobile food waste app for UK households: snap a receipt or scan a barcode, AI re
 
 ## Stack
 
-Turborepo monorepo. `apps/mobile`: Expo (React Native, TypeScript), Expo Router, NativeWind, expo-camera, expo-sqlite, expo-notifications, TanStack Query, Zustand. `apps/web`: Next.js API routes on Vercel, plus Vercel Cron. `packages/shared`: types, zod schemas and the API client. Supabase for Postgres, Auth and Storage. Gemini Flash vision for receipts with Groq as fallback; Open Food Facts and TheMealDB. Everything on free tiers, no card required.
+Turborepo monorepo. `apps/mobile`: Expo (React Native, TypeScript), Expo Router, NativeWind, expo-camera, expo-sqlite, expo-notifications, TanStack Query, Zustand. `apps/web`: Next.js API routes on Vercel, plus Vercel Cron. `packages/shared`: types, zod schemas and helpers, shipped as TypeScript source. Supabase for Postgres, Auth and Storage. Gemini Flash vision for receipts with Groq as fallback; Open Food Facts and TheMealDB. Everything on free tiers, no card required.
 
 ## Conventions
 
@@ -14,6 +14,8 @@ Turborepo monorepo. `apps/mobile`: Expo (React Native, TypeScript), Expo Router,
 - One issue per roadmap step, one branch per issue, merged by pull request. No direct commits to `main` after the initial scaffold.
 - AI keys live only in `apps/web` server code and Vercel environment variables, never in the mobile app.
 - Never commit `.env` values, signing keys or real receipts.
+- Add Expo packages with `npx expo install <package>` from `apps/mobile` so versions match the SDK.
+- Keep a single ESLint 9 and a single `react-native-reanimated` across the monorepo (see `overrides` in the root `package.json`).
 - See `ROADMAP.md` for the plan.
 
 ## Two-laptop workflow
