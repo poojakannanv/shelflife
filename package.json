@@ -1,0 +1,29 @@
+{
+  "name": "shelflife",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Mobile food waste app: scan receipts and barcodes, get reminders before food expires.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.13"
+  },
+  "packageManager": "npm@10.9.9",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "overrides": {
+    "react-native-reanimated": "4.7.1",
+    "react-native-worklets": "0.13.0"
+  }
+}
